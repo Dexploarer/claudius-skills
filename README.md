@@ -1,8 +1,5 @@
 # Claudius Skills
 
-[![Run in Smithery](https://smithery.ai/badge/skills/dexploarer)](https://smithery.ai/skills?ns=dexploarer&utm_source=github&utm_medium=badge)
-
-
 > Production-ready Claude Code extensibility configurations for developers at every level
 
 <div align="center">
